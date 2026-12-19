@@ -1,0 +1,11 @@
+*.json
+__pycache__/
+.venv/
+
+*.html
+
+.env
+.venv/
+__pycache__/
+*.partial
+*.log
